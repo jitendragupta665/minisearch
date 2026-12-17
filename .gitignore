@@ -1,0 +1,4 @@
+test_minisearch
+bench_minisearch
+test_asan
+test_tsan
